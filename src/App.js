@@ -1,8 +1,10 @@
 import './App.css';
+import MyComponent from './components/EvolutionDemo';
 
 function App() {
   return (
     <div className="App">
+      <MyComponent/>
     </div>
   );
 }
